@@ -1,0 +1,9 @@
+Stage,Model,Val_MAE,Val_RMSE,Val_R2,Test_RMSE,Test_R2
+Stage 1: Exogenous Baseline (42 feats),OLS Linear Regression,54.695,87.228,0.1057,,
+Stage 1: Exogenous Baseline (42 feats),Random Forest (Raw Temps),50.599,91.396,0.0182,,
+Stage 1: Exogenous Baseline (42 feats),"Ridge Regression (L2, alpha=500)",50.402,84.911,0.1526,84.275,0.1399
+Stage 2: Causal Lags + Spatial Anomalies (59 feats),"Ridge Regression (L2, alpha=300)",27.642,59.468,0.5653,60.593,0.5564
+Stage 2: GMM Regime-Switching MoE (59 feats),Soft Probability-Weighted MoE RF,29.543,59.447,0.5656,64.674,0.4946
+Stage 3: Stationary Tree Ensembles (59 feats),Random Forest Regressor,26.471,56.869,0.6025,60.432,0.5587
+Stage 3: Stationary Tree Ensembles (59 feats),Extra Trees Regressor (59 feats),26.35,56.819,0.6031,59.789,0.5681
+Stage 4: Multi-Horizon EWMA + Pruned Top 30 Feats,Extra Trees Regressor (Pruned Top 30),24.696,55.64,0.6095,57.683,0.6003
